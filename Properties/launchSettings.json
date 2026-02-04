@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Prueba para subir a git": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
